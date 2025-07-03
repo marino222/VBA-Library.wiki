@@ -1,5 +1,5 @@
-''vb
-# 
+```vb
+
 Public Function GetDownloadPath() As String
     'Diese Funktion ermittelt den Pfad zum persönlichen Download-Ordners
     'des aktuellen Benutzers
