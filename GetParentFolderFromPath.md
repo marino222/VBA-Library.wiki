@@ -1,3 +1,5 @@
+Ermittelt im PDM den übergeordneten Ornder einer Datei. Die Datei wird als gesamter Pfad spezifiziert. Die Funktion gibt den übergeordneten Ordner als IEdmFolder5-Objekt zurück.
+
 ```vb
 Public Function GetParentFolderFromPath(path As String) As IEdmFolder5
     'Ermittelt den übergeordneten Ordner aus einem Dateipfad
